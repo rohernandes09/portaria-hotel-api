@@ -1,0 +1,26 @@
+<div class="app-container" [class.mobile-sidebar-open]="isMobileMenuOpen">
+  <!-- Top header for mobile devices -->
+  <header class="mobile-header" *ngIf="showSidebar()">
+    <button class="hamburger-btn" (click)="toggleMobileMenu()" aria-label="Abrir menu" [class.active]="isMobileMenuOpen">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <div class="mobile-logo">
+      <span class="mobile-logo-emoji">🏨</span>
+      <span class="mobile-logo-text">GRAND PORTAL</span>
+    </div>
+    <div style="width: 40px;"></div> <!-- Spacer to balance header layout -->
+  </header>
+
+  <!-- Sidebar Component -->
+  <app-sidebar *ngIf="showSidebar()"></app-sidebar>
+
+  <!-- Backdrop click to close sidebar on mobile -->
+  <div class="sidebar-backdrop" *ngIf="showSidebar() && isMobileMenuOpen" (click)="closeMobileMenu()"></div>
+
+  <!-- Main Content container -->
+  <main class="main-content" [class.no-sidebar]="!showSidebar()">
+    <router-outlet></router-outlet>
+  </main>
+</div>

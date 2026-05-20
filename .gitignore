@@ -1,0 +1,51 @@
+# ==========================================
+# C# / .NET / Visual Studio Gitignore
+# ==========================================
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+appsettings.Development.json
+
+# ==========================================
+# Node / Angular / Web Gitignore
+# ==========================================
+node_modules/
+.angular/
+dist/
+tmp/
+.sass-cache/
+connect.lock
+coverage/
+lib-cov/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# ==========================================
+# Database / Containers Gitignore
+# ==========================================
+backend/hotel.db*
+.docker/
+
+# ==========================================
+# Portable node folder / Local CLI tools
+# ==========================================
+.bin/
+.gemini/
+
+# ==========================================
+# OS / System Gitignore
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
